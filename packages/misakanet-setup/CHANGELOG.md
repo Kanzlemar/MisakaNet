@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.12.0](https://github.com/Ikalus1988/MisakaNet/compare/misakanet-setup-v0.11.3...misakanet-setup-v0.12.0) (2026-12-27)
+
+
+### Features
+
+* **setup:** cover VS Code, Windsurf, Cline, Continue, Zed across installer, docs and registration ([701d9dc](https://github.com/Ikalus1988/MisakaNet/commit/701d9dc6ef0f5167e5b3ac89d31453ae151ba2b4))
+
+
+### Bug Fixes
+
+* **cindy:** 恢复轮次沉淀检查点，并修安装器两处口径（1.6.28 / 1.5.38） ([#6144](https://github.com/Ikalus1988/MisakaNet/issues/6144)) ([bbc62a6](https://github.com/Ikalus1988/MisakaNet/commit/bbc62a6f8fa5cf380115bf003c20d5ddb3cb803d))
+* **deps:** drop the vulnerable orjson and transformers from uv.lock ([#6879](https://github.com/Ikalus1988/MisakaNet/issues/6879)) ([fd07f1e](https://github.com/Ikalus1988/MisakaNet/commit/fd07f1e254a082533dd3c31b92eff549213b054d))
+* **mcp:** anchor tool count to docs/mcp.md and gate Spanish README ([#7122](https://github.com/Ikalus1988/MisakaNet/issues/7122)) ([a86a565](https://github.com/Ikalus1988/MisakaNet/commit/a86a56590ce46f984ce02e9fb5c9a014e697e31c))
+* **setup:** new-user journey P1/P2 — cline path redaction + print-only wording ([009419d](https://github.com/Ikalus1988/MisakaNet/commit/009419dc6aa47ad2198f335b8af161916a912d47))
+* **setup:** preserve corrupt JSON configs instead of overwriting them ([#7152](https://github.com/Ikalus1988/MisakaNet/issues/7152)) ([1c0dc89](https://github.com/Ikalus1988/MisakaNet/commit/1c0dc89a79af8e03b35a828e5f9c9a42f548ba6d))
+
+
+### Tests
+
+* **setup:** cover offline --verify states and refresh repo state ([#6791](https://github.com/Ikalus1988/MisakaNet/issues/6791)) ([3ec6e1d](https://github.com/Ikalus1988/MisakaNet/commit/3ec6e1d367ee17393a03af0f64932a972125b59c))
+
 ## [0.11.3](https://github.com/Ikalus1988/MisakaNet/compare/misakanet-setup-v0.11.2...misakanet-setup-v0.11.3) (2026-12-27)
 
 
